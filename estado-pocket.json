@@ -1,0 +1,80 @@
+{
+  "esquema_version": "0.2",
+  "compatible_con": "0.1",
+  "instantanea_oficial": "estado HQ",
+  "lectura_id": "LEC-SINT-202612162115",
+  "generado_en": "2026-12-16T21:15:00-06:00",
+  "leido_en": "2026-12-17T03:15:00.000Z",
+  "zona": "America/Mexico_City",
+  "fuente": "HQ · Estado (solo lectura) — SINTÉTICA",
+  "fuente_modo": "solo_lectura",
+  "sintetico": true,
+  "umbral_desactualizado_min": 90,
+  "confirmada_vigencia_min": 10,
+  "lectura": {
+    "edad_min_al_generar": 0,
+    "desactualizada": false,
+    "fuente_fallo": false,
+    "contrato_ok": true,
+    "errores": []
+  },
+  "sistema": {
+    "semaforo": "ACTIVO",
+    "desde": "2026-12-16T22:15:00.000Z",
+    "segun_lectura_desactualizada": false
+  },
+  "asistentes": [
+    {
+      "id": "alfred",
+      "nombre": "Alfred",
+      "estado": "conf",
+      "etiqueta": "Actividad confirmada",
+      "desconocido": false,
+      "ultima_evidencia_en": "2026-12-17T03:12:00.000Z",
+      "ultimo_registro_en": "2026-12-17T03:12:00.000Z",
+      "encargo_titulo": "Investigación comparativa (ficticia)",
+      "confirmada_hasta": "2026-12-17T03:22:00.000Z"
+    },
+    {
+      "id": "vision",
+      "nombre": "Vision",
+      "estado": "rev",
+      "etiqueta": "Revisión",
+      "desconocido": false,
+      "ultima_evidencia_en": "2026-12-17T02:34:00.000Z",
+      "ultimo_registro_en": "2026-12-17T02:34:00.000Z",
+      "encargo_titulo": "Revisión cruzada de borrador (ficticio)"
+    },
+    {
+      "id": "jarvis",
+      "nombre": "Jarvis",
+      "estado": "exec",
+      "etiqueta": "En ejecución según último registro",
+      "desconocido": false,
+      "ultima_evidencia_en": "2026-12-17T02:47:00.000Z",
+      "ultimo_registro_en": "2026-12-17T02:47:00.000Z",
+      "encargo_titulo": "Prototipo de animación (ficticio)"
+    },
+    {
+      "id": "friday",
+      "nombre": "Friday",
+      "estado": "esp",
+      "etiqueta": "Espera de próxima ejecución",
+      "desconocido": false,
+      "ultima_evidencia_en": "2026-12-17T02:20:00.000Z",
+      "ultimo_registro_en": "2026-12-17T02:20:00.000Z"
+    }
+  ],
+  "avance": {
+    "mostrar": false,
+    "hechos": null,
+    "total": null,
+    "motivo": "sin_informacion_de_avance"
+  },
+  "extension_hq": {
+    "decisiones_pendientes": 2,
+    "encargos_activos": 4,
+    "semaforo": "ACTIVO",
+    "proxima_confirmada_vence_en": "2026-12-17T03:22:00.000Z"
+  }
+}
